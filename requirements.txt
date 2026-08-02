@@ -1,0 +1,7 @@
+flask>=3.0
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+pypdf>=4.0
+numpy>=1.26
+pytesseract>=0.3.10
+pdf2image>=1.17
